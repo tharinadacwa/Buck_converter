@@ -4,9 +4,9 @@
 
 | Loss Component | Power (W) | % of Output |
 |---|---|---|
-| MOSFET Conduction | 0.350 | 0.28% |
-| MOSFET Switching | 0.241 | 0.19% |
-| MOSFET Gate Drive | 0.032 | 0.03% |
+| MOSFET Conduction | 0.157 | 0.12% |
+| MOSFET Switching | 0.1928 | 0.15% |
+| MOSFET Gate Drive | 0.0628 | 0.05% |
 | Diode Conduction | 2.688 | 2.15% |
 | Inductor Copper | 0.574 | 0.46% |
 | Inductor Core | 0.400 | 0.32% |
@@ -25,7 +25,7 @@
 ### Full Load at V_in = 36 V (Worst Case)
 
 ```
-η = P_out / (P_out + P_loss) = 125 / (125 + 4.345) = 125 / 129.345 = 96.6 %
+η = P_out / (P_out + P_loss) = 125 / (125 + 4.175) = 125 / 129.345 = 96.7 %
 ```
 
 ### Full Load at V_in = 24 V (Best Case - Lower Switching Losses)
