@@ -69,6 +69,3 @@ All semiconductor voltage ratings must exceed 44 V with margin. We target V_GS r
 | Duty Cycle (min) | 0.398 |
 | Input Current (max) | 5.787 A |
 
----
-
-*For complete specification details and component selection, refer to the full design document.*

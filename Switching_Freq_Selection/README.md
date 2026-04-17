@@ -58,6 +58,3 @@ The converter is designed to operate in **Continuous Conduction Mode (CCM)** acr
    - Wide availability
    - Cost-effective for production volumes
 
----
-
-*For detailed inductor design and CCM verification, refer to Section 3 of the design document.*

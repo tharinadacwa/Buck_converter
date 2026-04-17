@@ -144,6 +144,3 @@ Output is 14 V; we use 25 V rated capacitors. Derating factor = 14/25 = 56 %, we
 - Keep trace lengths < 10 mm between capacitors and switching node
 - Use at least 2–3 vias per pad to minimize inductance
 
----
-
-*For input capacitor design and PCB layout, refer to Section 5 of the design document.*

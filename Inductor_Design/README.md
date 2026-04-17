@@ -224,6 +224,3 @@ B_core = k × f^n × ΔB^m × V_core = 0.3 - 0.5 W (from manufacturer curves)
 
 5. **Flux density margin** of 0.09 T below saturation (0.29 T vs. 0.38 T) provides adequate margin for temperature and manufacturing tolerance.
 
----
-
-*For PCB layout and thermal management of the inductor, refer to Section 6 of the design document.*
